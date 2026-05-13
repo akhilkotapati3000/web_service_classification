@@ -1,0 +1,12 @@
+sentence-transformers
+torch
+scikit-learn
+pandas
+numpy
+requests
+joblib
+streamlit
+google-search-results
+beautifulsoup4
+lxml
+duckduckgo-search
